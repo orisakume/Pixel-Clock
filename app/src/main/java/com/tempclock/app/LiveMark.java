@@ -30,7 +30,7 @@ final class LiveMark extends View implements SensorEventListener {
         sensors=(SensorManager)context.getSystemService(Context.SENSOR_SERVICE);
         setOnClickListener(v->animate().rotationY(-24).scaleX(.92f).setDuration(130)
             .withEndAction(()->animate().rotationY(0).scaleX(1).setDuration(260).start()).start());
-        setContentDescription("Dialora · Tilt clock face");
+        setContentDescription("Pixel Clock · Tilt clock face");
     }
     @Override protected void onSizeChanged(int w,int h,int oldW,int oldH){
         icon.setBounds(0,0,w,h);

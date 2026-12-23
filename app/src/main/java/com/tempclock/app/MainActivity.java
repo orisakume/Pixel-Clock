@@ -64,8 +64,20 @@ public final class MainActivity extends Activity {
         }
     };
     android.hardware.SensorManager motionSensors;
+    @Override protected void onNewIntent(Intent intent){
+        super.onNewIntent(intent);
+        setIntent(intent);
+        handleWeather(intent);
+    }
+    private void handleWeather(Intent intent){
+        if(intent!=null&&intent.getBooleanExtra("weather",false)){
+            intent.removeExtra("weather");
+            handler.post(()->{if(!isFinishing()&&!isDestroyed())WeatherJob.ask(this,()->{});});
+        }
+    }
     @Override protected void onResume(){
         super.onResume();
+        handleWeather(getIntent());
         motionSensors=getSystemService(android.hardware.SensorManager.class);
         if(motionSensors!=null&&android.animation.ValueAnimator.areAnimatorsEnabled()){
             android.hardware.Sensor sensor=motionSensors.getDefaultSensor(android.hardware.Sensor.TYPE_GAME_ROTATION_VECTOR);
@@ -421,7 +433,7 @@ public final class MainActivity extends Activity {
             startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
                 .putExtra(Settings.EXTRA_APP_PACKAGE,getPackageName()));
         }catch(ActivityNotFoundException e){
-            toast("Open Android Settings to manage Dialora notifications");
+            toast("Open Android Settings to manage Pixel Clock notifications");
         }
     }
     void permissions(){
@@ -920,6 +932,7 @@ public final class MainActivity extends Activity {
     }
     LinearLayout access,settingsPage,settingsContent,settingsBar;
     ScrollView settingsScroll;
+    boolean weatherPrompted;
     int widgetIndex;
     Object settingsBack;
     void settings(){
@@ -1003,7 +1016,7 @@ public final class MainActivity extends Activity {
         LinearLayout widgets=ui.row();
         widgets.setPadding(ui.d(4),0,ui.d(4),0);
         ui.weight(widgets,ui.title("Clock widgets",15));
-        widgets.addView(ui.text("18 styles  ›",15,ui.accent,true));
+        widgets.addView(ui.text("30 styles  ›",15,ui.accent,true));
         widgets.setFocusable(true);
 
         appearance.addView(widgets,new LinearLayout.LayoutParams(-1,ui.d(54)));
@@ -1096,7 +1109,7 @@ public final class MainActivity extends Activity {
             android.content.pm.PackageInfo pkg=getPackageManager().getPackageInfo(getPackageName(),0);
             version="Version "+pkg.versionName+"  ·  Build "+pkg.versionCode;
         }catch(android.content.pm.PackageManager.NameNotFoundException ignored){}
-        name.addView(ui.caption("Dialora · "+version));
+        name.addView(ui.caption("Pixel Clock · "+version));
         ui.weight(line,name);
         TextView arrow=ui.text("›",28,ui.accent,true);
         arrow.setPadding(ui.d(6),0,ui.d(6),0);
@@ -1113,10 +1126,10 @@ public final class MainActivity extends Activity {
             if(expand)tile.post(()->tile.requestRectangleOnScreen(
                 new android.graphics.Rect(0,0,tile.getWidth(),Math.min(tile.getHeight(),ui.d(440))),false));
         });
-        info(about,"What’s new","Dialora adds resizable clocks, three new designs and a smoother World clock list. Atlas follows your saved cities. Tap its page number for more cities. Tap a widget to open Dialora. Widgets follow your phone’s time format.");
+        info(about,"What’s new","Pixel Clock adds 12 faces and panels, live widget previews and optional weather by city. Atlas follows your saved cities. Tap its page number for more cities. Tap a widget to open Pixel Clock. Widgets follow your phone’s time format.");
         info(about,"Recent updates","Adjust volume in 5% steps or use − and + for 1%. Settings apply instantly. Long-press alarms to edit or delete, or select multiple alarms and cities.");
         info(about,"Clock tools","Schedule repeating alarms with snooze, advance reminders and gradual volume. Compare local times around the world, run timers and record lap splits.");
-        info(about,"Privacy & storage","Alarms, cities and preferences stay on this device. No account, analytics or internet access. Clearing app data removes your saved settings and alarms.");
+        info(about,"Privacy & storage","Alarms, cities and preferences stay on this device. No account or analytics. Weather connects to Open-Meteo only if you opt in. Clearing app data removes your saved settings and alarms.");
         info(about,"Android 8.0 and later",getPackageName()+"  ·  Android app");
         about.addView(ui.button("Android app details",false,()->startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,Uri.parse("package:"+getPackageName())))));
     }

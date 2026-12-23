@@ -1,0 +1,7 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/coal">
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layoutDirection="ltr">
+<TextClock android:id="@+id/size_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="hh" android:format24Hour="HH" android:textColor="#ffffff" android:layout_gravity="center" android:fontFamily="sans-serif-black" android:includeFontPadding="false" android:singleLine="true" android:textSize="59dp" />
+<TextClock android:id="@+id/size_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="mm" android:format24Hour="mm" android:textColor="#ffffff" android:layout_gravity="center" android:fontFamily="sans-serif-black" android:includeFontPadding="false" android:singleLine="true" android:textSize="59dp" android:layout_marginStart="20dp"/>
+</LinearLayout>
+
+</FrameLayout>

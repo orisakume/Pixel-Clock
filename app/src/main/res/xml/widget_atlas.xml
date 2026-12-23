@@ -4,4 +4,5 @@
     android:minResizeWidth="162dp" android:minResizeHeight="95dp"
     android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0"
     android:widgetCategory="home_screen" android:initialLayout="@layout/widget_atlas"
-    android:previewLayout="@layout/atlas_preview"/>
+    android:previewImage="@drawable/preview_atlas"
+    android:previewLayout="@layout/sample_atlas"/>

@@ -17,4 +17,16 @@
     <string name="widget_flip">Flip</string>
     <string name="widget_meridian">Meridian</string>
     <string name="widget_eclipse">Eclipse</string>
+    <string name="widget_dusk">Dusk</string>
+    <string name="widget_halo">Halo</string>
+    <string name="widget_cinder">Cinder</string>
+    <string name="widget_violet">Violet</string>
+    <string name="widget_city">City</string>
+    <string name="widget_tower">Tower</string>
+    <string name="widget_ribbon">Ribbon</string>
+    <string name="widget_horizon">Horizon</string>
+    <string name="widget_quartet">Quartet</string>
+    <string name="widget_wake">Wake</string>
+    <string name="widget_journal">Journal</string>
+    <string name="widget_block">Block</string>
 </resources>

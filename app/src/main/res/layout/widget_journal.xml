@@ -1,0 +1,17 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/graphite">
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="9dp" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layoutDirection="ltr">
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.3" android:background="#19191a" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layoutDirection="ltr">
+<TextClock android:id="@+id/size_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="hh:mm" android:format24Hour="HH:mm" android:textColor="#ffffff" android:layout_gravity="center" android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true" android:textSize="22dp" />
+<TextClock android:id="@+id/size_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEE, MMM d" android:format24Hour="EEE, MMM d" android:textColor="#b2b2b9" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="10dp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/journal_row_0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layoutDirection="ltr">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="City" android:textColor="#eeeeee" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="14dp" android:id="@+id/journal_city_0" android:ellipsize="end" android:maxWidth="113dp"/>
+<TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="h:mm a" android:format24Hour="HH:mm" android:textColor="#c8bcff" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="16dp" android:id="@+id/journal_clock_0" android:layout_marginStart="18dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/journal_row_1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layoutDirection="ltr">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="City" android:textColor="#eeeeee" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="14dp" android:id="@+id/journal_city_1" android:ellipsize="end" android:maxWidth="113dp"/>
+<TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="h:mm a" android:format24Hour="HH:mm" android:textColor="#c8bcff" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="16dp" android:id="@+id/journal_clock_1" android:layout_marginStart="18dp"/>
+</LinearLayout>
+</LinearLayout>
+
+</FrameLayout>

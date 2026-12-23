@@ -4,4 +4,5 @@
     android:minResizeWidth="132dp" android:minResizeHeight="48dp"
     android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0"
     android:widgetCategory="home_screen" android:initialLayout="@layout/widget_eclipse"
-    android:previewLayout="@layout/widget_eclipse"/>
+    android:previewImage="@drawable/preview_eclipse"
+    android:previewLayout="@layout/sample_eclipse"/>

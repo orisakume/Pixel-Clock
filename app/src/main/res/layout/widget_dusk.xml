@@ -1,0 +1,6 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/sunset">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weather" android:textColor="#ffda82" android:layout_gravity="top|start" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="12dp" android:id="@+id/sky" android:layout_margin="13dp"/>
+<TextClock android:id="@+id/size_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEE d" android:format24Hour="EEE d" android:textColor="#ffffff" android:layout_gravity="bottom|center_horizontal" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="11dp" android:layout_marginBottom="11dp"/>
+<AnalogClock android:layout_width="match_parent" android:layout_height="match_parent"  android:layout_gravity="center" android:dial="@drawable/hollow" android:hand_hour="@drawable/hand_short" android:hand_minute="@drawable/hand_long" android:hand_second="@drawable/needle"/>
+
+</FrameLayout>

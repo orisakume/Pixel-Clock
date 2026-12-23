@@ -4,4 +4,5 @@
     android:minResizeWidth="132dp" android:minResizeHeight="48dp"
     android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0"
     android:widgetCategory="home_screen" android:initialLayout="@layout/widget_daybreak"
-    android:previewLayout="@layout/widget_daybreak"/>
+    android:previewImage="@drawable/preview_daybreak"
+    android:previewLayout="@layout/sample_daybreak"/>

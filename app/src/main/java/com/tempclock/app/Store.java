@@ -36,7 +36,7 @@ final class Store {
     ArrayList<Alarm> alarms(){ArrayList<Alarm> result=new ArrayList<>();try{JSONArray a=new JSONArray(p.getString("alarms","[]"));for(int i=0;i<a.length();i++){Alarm item=Alarm.from(a.getJSONObject(i));defaults(item);result.add(item);}}catch(Exception ignored){}return result;}
     void put(Alarm a){ArrayList<Alarm> list=alarms();list.removeIf(x->x.id.equals(a.id));list.add(a);writeAlarms(list);}
     void removeAlarm(String id){ArrayList<Alarm> list=alarms();list.removeIf(x->x.id.equals(id));writeAlarms(list);}
-    void writeAlarms(List<Alarm> list){JSONArray j=new JSONArray();for(Alarm a:list)j.put(a.json());p.edit().putString("alarms",j.toString()).commit();}
+    void writeAlarms(List<Alarm> list){JSONArray j=new JSONArray();for(Alarm a:list)j.put(a.json());p.edit().putString("alarms",j.toString()).commit();ClockWidgets.refresh(context,27);}
     Alarm alarm(String id){for(Alarm a:alarms())if(a.id.equals(id))return a;return null;}
     ArrayList<Timer> timers(){ArrayList<Timer> result=new ArrayList<>();try{JSONArray a=new JSONArray(p.getString("timers","[]"));for(int i=0;i<a.length();i++)result.add(Timer.from(a.getJSONObject(i)));}catch(Exception ignored){}return result;}
     void put(Timer t){ArrayList<Timer> list=timers();list.removeIf(x->x.id.equals(t.id));list.add(t);writeTimers(list);}

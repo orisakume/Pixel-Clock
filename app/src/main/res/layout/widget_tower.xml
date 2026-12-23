@@ -1,0 +1,12 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/coal">
+<LinearLayout android:layout_width="match_parent" android:paddingTop="6dp" android:layout_height="match_parent" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layoutDirection="ltr">
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layoutDirection="ltr">
+<TextClock android:id="@+id/size_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="MMM dd  EEE " android:format24Hour="MMM dd  EEE " android:textColor="#ffffff" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="10dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weather" android:textColor="#ffda82" android:layout_gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:singleLine="true" android:textSize="10dp" android:id="@+id/sky" />
+</LinearLayout>
+<FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<TextClock android:id="@+id/size_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="hh:mm" android:format24Hour="HH:mm" android:textColor="#ffffff" android:layout_gravity="center" android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true" android:textSize="47dp" android:scaleY="1.85" />
+</FrameLayout>
+</LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,4 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/fire_glow">
+<AnalogClock android:layout_width="match_parent" android:layout_height="match_parent"  android:layout_gravity="center" android:dial="@drawable/ghost" android:hand_hour="@drawable/hand_short" android:hand_minute="@drawable/hand_long" android:hand_second="@drawable/needle"/>
+
+</FrameLayout>

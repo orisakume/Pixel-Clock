@@ -4,4 +4,5 @@
     android:minResizeWidth="60dp" android:minResizeHeight="60dp"
     android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0"
     android:widgetCategory="home_screen" android:initialLayout="@layout/widget_serif"
-    android:previewLayout="@layout/widget_serif"/>
+    android:previewImage="@drawable/preview_serif"
+    android:previewLayout="@layout/sample_serif"/>

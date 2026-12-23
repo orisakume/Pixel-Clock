@@ -4,4 +4,5 @@
     android:minResizeWidth="132dp" android:minResizeHeight="48dp"
     android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0"
     android:widgetCategory="home_screen" android:initialLayout="@layout/widget_matrix"
-    android:previewLayout="@layout/widget_matrix"/>
+    android:previewImage="@drawable/preview_matrix"
+    android:previewLayout="@layout/sample_matrix"/>

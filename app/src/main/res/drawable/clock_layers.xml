@@ -1,0 +1,5 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/clock_face"/>
+    <item><rotate android:fromDegrees="-60" android:toDegrees="4940" android:pivotX="50%" android:pivotY="50%" android:drawable="@drawable/clock_hour"/></item>
+    <item><rotate android:fromDegrees="60" android:toDegrees="60060" android:pivotX="50%" android:pivotY="50%" android:drawable="@drawable/clock_minute"/></item>
+</layer-list>

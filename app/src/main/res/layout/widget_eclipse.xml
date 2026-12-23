@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:background="@drawable/eclipse_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="horizontal" android:layoutDirection="ltr" android:padding="5dp">
+<AnalogClock android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+        android:dial="@drawable/prism_face" android:hand_hour="@drawable/prism_hour"
+        android:hand_second="@drawable/sweep" android:hand_minute="@drawable/prism_minute"/><LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" >
+<TextClock android:id="@+id/size_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEEE" android:format24Hour="EEEE"  android:singleLine="true" android:includeFontPadding="false" android:fontFamily="serif" android:textSize="17dp" android:textColor="#aff4f9"/>
+<TextClock android:id="@+id/size_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="MMM d" android:format24Hour="MMM d"  android:singleLine="true" android:includeFontPadding="false" android:fontFamily="sans-serif-medium" android:textSize="22dp" android:textColor="#fbf4ff"/>
+</LinearLayout>
+</LinearLayout>

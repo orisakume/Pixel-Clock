@@ -1,0 +1,104 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <application android:allowBackup="false" android:label="@string/app_name" android:icon="@drawable/ic_clock" android:theme="@style/AppTheme" android:supportsRtl="true">
+        <meta-data android:name="com.android.launcher3.LEVEL_PER_TICK_ICON_ROUND" android:resource="@drawable/ic_clock"/>
+        <meta-data android:name="com.android.launcher3.HOUR_LAYER_INDEX" android:value="1"/>
+        <meta-data android:name="com.android.launcher3.MINUTE_LAYER_INDEX" android:value="2"/>
+        <meta-data android:name="com.android.launcher3.DEFAULT_HOUR" android:value="10"/>
+        <meta-data android:name="com.android.launcher3.DEFAULT_MINUTE" android:value="10"/>
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name=".RingActivity" android:exported="false" android:showWhenLocked="true" android:turnScreenOn="true" android:excludeFromRecents="true" android:launchMode="singleTop"/>
+        <receiver android:name=".AlarmReceiver" android:exported="false"/>
+        <receiver android:name=".RestoreReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:name=".RingService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+        <receiver android:name=".ClockWidgets$Porcelain" android:label="@string/widget_porcelain" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_porcelain"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Midnight" android:label="@string/widget_midnight" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_midnight"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Prism" android:label="@string/widget_prism" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_prism"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Hex" android:label="@string/widget_hex" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_hex"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Orbit" android:label="@string/widget_orbit" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_orbit"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Pebble" android:label="@string/widget_pebble" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_pebble"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Ember" android:label="@string/widget_ember" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_ember"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Stack" android:label="@string/widget_stack" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_stack"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Mist" android:label="@string/widget_mist" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_mist"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Serif" android:label="@string/widget_serif" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_serif"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Dots" android:label="@string/widget_dots" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_dots"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$London" android:label="@string/widget_london" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_london"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Matrix" android:label="@string/widget_matrix" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_matrix"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Daybreak" android:label="@string/widget_daybreak" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_daybreak"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Atlas" android:label="@string/widget_atlas" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_atlas"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Flip" android:label="@string/widget_flip" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_flip"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Meridian" android:label="@string/widget_meridian" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_meridian"/>
+        </receiver>
+        <receiver android:name=".ClockWidgets$Eclipse" android:label="@string/widget_eclipse" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_eclipse"/>
+        </receiver>
+    </application>
+</manifest>

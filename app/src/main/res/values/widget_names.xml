@@ -1,0 +1,20 @@
+<resources>
+    <string name="widget_porcelain">Porcelain</string>
+    <string name="widget_midnight">Midnight</string>
+    <string name="widget_prism">Prism</string>
+    <string name="widget_hex">Hex</string>
+    <string name="widget_orbit">Orbit</string>
+    <string name="widget_pebble">Pebble</string>
+    <string name="widget_ember">Ember</string>
+    <string name="widget_stack">Stack</string>
+    <string name="widget_mist">Mist</string>
+    <string name="widget_serif">Serif</string>
+    <string name="widget_dots">Dots</string>
+    <string name="widget_london">London</string>
+    <string name="widget_matrix">Matrix</string>
+    <string name="widget_daybreak">Daybreak</string>
+    <string name="widget_atlas">Atlas</string>
+    <string name="widget_flip">Flip</string>
+    <string name="widget_meridian">Meridian</string>
+    <string name="widget_eclipse">Eclipse</string>
+</resources>

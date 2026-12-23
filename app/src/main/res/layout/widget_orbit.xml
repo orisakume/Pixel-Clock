@@ -1,0 +1,5 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_clock" android:layout_width="match_parent" android:layout_height="match_parent">
+    <AnalogClock android:layout_width="match_parent" android:layout_height="match_parent"
+        android:dial="@drawable/orbit_face" android:hand_hour="@drawable/orbit_hour"
+        android:hand_second="@drawable/sweep_dot" android:hand_minute="@drawable/orbit_minute"/>
+</FrameLayout>
